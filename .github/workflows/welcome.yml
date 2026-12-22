@@ -4,4 +4,8 @@ on:
       types: [opened]
 permissions: 
     pull-requests: write
+jobs:
+   welcome:
+       name: Greetings
+       runs-on: ubuntu-latest
   
